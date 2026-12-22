@@ -4,6 +4,12 @@ Vote for your favourite coffee. Built with Flask, SQLite and plain JavaScript.
 
 ![Screenshot of the voting page](docs/screenshot.png)
 
+
+
+**Live demo:** https://agent-6b2a842f76372c93e86b--stellular-elf-10c3a4.netlify.app/
+
+
+
 ## Setup and run
 
 Needs Python 3.10 or newer.
